@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayac-81123 - Sifirlama Onay</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#002111",
+                        "primary-fixed": "#ffdadb",
+                        "error": "#ffb4ab",
+                        "background": "#111125",
+                        "surface-container-high": "#28283d",
+                        "on-primary-container": "#5b0017",
+                        "surface-variant": "#333348",
+                        "primary": "#ffb2b7",
+                        "surface-tint": "#ffb2b7",
+                        "secondary-fixed-dim": "#66dca9",
+                        "surface-dim": "#111125",
+                        "tertiary-container": "#25a46d",
+                        "on-secondary": "#003825",
+                        "on-primary": "#67001c",
+                        "on-secondary-fixed": "#002114",
+                        "on-surface-variant": "#e2bebf",
+                        "surface-bright": "#37374d",
+                        "on-tertiary-container": "#00311c",
+                        "on-surface": "#e2e0fc",
+                        "surface-container-highest": "#333348",
+                        "inverse-on-surface": "#2f2e43",
+                        "surface-container-low": "#1a1a2e",
+                        "secondary": "#66dca9",
+                        "surface-container": "#1e1e32",
+                        "primary-fixed-dim": "#ffb2b7",
+                        "inverse-primary": "#b71d3f",
+                        "inverse-surface": "#e2e0fc",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-fixed": "#40000e",
+                        "tertiary-fixed": "#84f9ba",
+                        "tertiary": "#67dc9f",
+                        "on-secondary-container": "#003120",
+                        "primary-container": "#fc536d",
+                        "surface": "#111125",
+                        "surface-container-lowest": "#0c0c1f",
+                        "tertiary-fixed-dim": "#67dc9f",
+                        "secondary-fixed": "#84f8c4",
+                        "on-secondary-fixed-variant": "#005138",
+                        "secondary-container": "#22a476",
+                        "error-container": "#93000a",
+                        "outline": "#a9898a",
+                        "on-tertiary-fixed-variant": "#005232",
+                        "on-primary-fixed-variant": "#91002b",
+                        "on-tertiary": "#003921",
+                        "on-error": "#690005",
+                        "on-background": "#e2e0fc",
+                        "outline-variant": "#5a4042"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen relative overflow-hidden flex flex-col selection:bg-primary-container selection:text-white">
+<!-- Background App State (Blurred) -->
+<div class="absolute inset-0 w-full h-full filter blur-[12px] opacity-40 pointer-events-none flex flex-col z-0">
+<!-- TopAppBar Placeholder -->
+<header class="flex justify-between items-center px-6 py-4 w-full max-w-screen-2xl mx-auto bg-slate-950/80 backdrop-blur-xl docked w-full top-0 z-50">
+<h1 class="text-2xl font-bold tracking-tighter text-[#e94560] font-['Space_Grotesk']">Sayac-81123</h1>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400">dark_mode</span>
+<span class="material-symbols-outlined text-slate-400">settings</span>
+</div>
+</header>
+<!-- Main Content Area Placeholder (Asymmetric Counter) -->
+<main class="flex-grow flex items-center justify-center relative p-8">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-low/50 to-background z-0"></div>
+<div class="relative z-10 w-full max-w-4xl grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+<!-- Data Col -->
+<div class="md:col-span-8 flex flex-col items-start justify-center pl-4 md:pl-12">
+<p class="font-label text-sm uppercase tracking-[0.2em] text-on-surface-variant/70 mb-2">Current Count</p>
+<div class="text-[12rem] leading-none font-headline font-bold text-primary tracking-tighter drop-shadow-[0_20px_40px_rgba(233,69,96,0.15)]">
+                        8,112
+                    </div>
+</div>
+<!-- Action Col -->
+<div class="md:col-span-4 flex flex-col gap-6 items-end">
+<div class="w-full h-32 rounded-3xl bg-surface-container-high/60"></div>
+<div class="w-2/3 h-16 rounded-2xl bg-primary/20"></div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Placeholder (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-slate-950/90 backdrop-blur-2xl rounded-t-[32px]">
+<div class="w-12 h-12 rounded-2xl bg-surface-container-highest"></div>
+<div class="w-16 h-16 rounded-full bg-primary/40 -translate-y-4"></div>
+<div class="w-12 h-12 rounded-2xl bg-surface-container-highest"></div>
+</nav>
+</div>
+<!-- Modal Overlay -->
+<div class="absolute inset-0 w-full h-full bg-surface-dim/80 backdrop-blur-[4px] z-40 flex items-center justify-center p-4">
+<!-- Dialog Box (The Object) -->
+<div class="bg-surface-container-low rounded-[2rem] w-full max-w-md shadow-[0px_40px_80px_rgba(0,0,0,0.5)] overflow-hidden relative transform scale-100 transition-transform">
+<!-- Ambient Glow -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-error/10 rounded-full blur-[64px] pointer-events-none"></div>
+<div class="p-8 md:p-10 flex flex-col relative z-10">
+<!-- Icon Header -->
+<div class="mb-6 flex justify-start">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-highest flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-4xl text-error" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+</div>
+<!-- Text Content -->
+<h2 class="font-headline text-2xl md:text-3xl font-bold text-on-surface mb-3 tracking-tight">Sifirla</h2>
+<p class="font-body text-base text-on-surface-variant font-medium leading-relaxed mb-10 pr-4">
+                    Sayac sifirlanacak. Onayliyor musunuz?
+                </p>
+<!-- Actions -->
+<div class="flex gap-4 justify-end mt-auto">
+<!-- Cancel Button -->
+<button class="px-6 py-4 rounded-xl bg-surface-container hover:bg-surface-container-highest text-on-surface font-body font-medium transition-all active:scale-[0.97]">
+                        Iptal
+                    </button>
+<!-- Confirm Button (Destructive CTA) -->
+<button class="px-6 py-4 rounded-xl bg-gradient-to-br from-error to-error-container text-on-error hover:opacity-90 font-body font-semibold shadow-[0_10px_20px_rgba(255,180,171,0.1)] transition-all active:scale-[0.97] flex items-center gap-2">
+<span>Sifirla</span>
+<span class="material-symbols-outlined text-sm">restart_alt</span>
+</button>
+</div>
+</div>
+<!-- Subtle Border overlay (Ghost border) -->
+<div class="absolute inset-0 rounded-[2rem] border border-outline-variant/15 pointer-events-none"></div>
+</div>
+</div>
+</body></html>
